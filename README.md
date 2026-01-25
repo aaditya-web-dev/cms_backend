@@ -37,6 +37,7 @@ cms_backend/
 │   ├── __init__.py
 │   ├── asgi.py                 # ASGI configuration for async servers
 │   ├── urls.py                 # Root URL configuration
+|   └── settings.py             # settings
 │   └── wsgi.py                 # WSGI configuration for deployment
 │
 ├── content/                    # Content management app
