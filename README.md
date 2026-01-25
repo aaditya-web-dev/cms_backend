@@ -1,23 +1,86 @@
-# Content Management System (CMS) – Backend
+# 🖥️ Content Management System (CMS) – Backend
 
-A scalable and secure **Content Management System (CMS) backend** built using **Django REST Framework**, designed to manage dynamic pages, sub-pages, modular content sections, and user roles with **JWT authentication** and **Role-Based Access Control (RBAC)**.
+A **scalable, secure, and modular Content Management System (CMS) backend** built using **Django REST Framework (DRF)**.  
+This system is designed to manage **dynamic pages, nested sub-pages, reusable modular content sections**, and **user roles** with **JWT authentication** and **Role-Based Access Control (RBAC)**.
+
+---
+
+## ✨ Key Highlights
+
+- 🔐 **JWT Authentication** for secure API access
+- 👨‍💻 **Role-Based Access Control (RBAC)** with fine-grained permissions
+- 📄 **Dynamic Pages & Sub-pages** with hierarchical structure
+- 📂 **Modular Content Sections** reusable across pages
+- ⚡ **Optimized Database Queries** using `select_related` & `prefetch_related`
+- 🌐 **RESTful APIs** following production-grade REST standards
+- 🛠️ **Modular & Scalable Architecture** suitable for enterprise use
 
 ---
 
 ## 🚀 Features
 
-- RESTful APIs for managing:
-  - Pages
-  - Sub-pages
-  - Content sections
-  - User roles & permissions
-- JWT-based authentication for secure API access
-- Role-Based Access Control (RBAC) to enforce permission-driven operations
-- Modular and reusable backend architecture
-- Optimized database queries for improved performance
-- Production-ready API structure following REST standards
+### 📄 Pages & Sub-pages Management
+- Create, update, delete, and retrieve pages dynamically
+- Support for nested sub-pages (parent-child hierarchy)
+- Slug-based routing for SEO-friendly URLs
+- Page status control (draft / published / archived)
 
 ---
+
+### 📂 Content Sections
+- Create reusable modular content sections
+- Assign multiple sections to pages
+- Control:
+  - Section order per page
+  - Active/inactive state
+- Easy assignment and unassignment of sections
+- Automatic order normalization to maintain hierarchy
+
+---
+
+### 👨‍💻 User Roles & Permissions
+- Built-in roles:
+  - **SuperAdmin**
+  - **Admin**
+  - **SEO**
+  - Custom roles supported
+- Fine-grained CRUD permissions per role
+- Permissions enforced at:
+  - View level
+  - Serializer level
+  - API action level
+
+---
+
+### 🔐 JWT-based Authentication
+- Secure authentication using **JSON Web Tokens**
+- Access & Refresh token support
+- Token rotation and expiration handling
+- Role-based access enforced after authentication
+
+---
+
+### 🌐 RESTful API Endpoints
+- Standard CRUD endpoints with pagination
+- Custom endpoints for:
+  - Navigation tree generation
+  - Section assignment
+  - Section ordering
+- Clean, predictable API responses
+- Version-ready API structure (`/api/v1/`)
+
+---
+
+### ⚡ Optimized Performance
+- Query optimization using:
+  - `select_related`
+  - `prefetch_related`
+- Minimal payload responses using serializer field control
+- Efficient ordering logic for content sections
+
+---
+
+
 
 ## 🛠 Tech Stack
 
