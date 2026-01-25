@@ -32,6 +32,38 @@ A scalable and secure **Content Management System (CMS) backend** built using **
 ## 📂 Project Structure (High Level)
 
 
+cms_backend/
+├── cms_backend/                # Django project configuration
+│   ├── __init__.py
+│   ├── asgi.py                 # ASGI configuration for async servers
+│   ├── urls.py                 # Root URL configuration
+│   └── wsgi.py                 # WSGI configuration for deployment
+│
+├── content/                    # Content management app
+│   ├── migrations/             # Database migrations
+│   ├── admin.py                # Django admin customizations
+│   ├── apps.py                 # App configuration
+│   ├── models.py               # Database models
+│   ├── serializers.py          # DRF serializers
+│   ├── tests.py                # Unit and integration tests
+│   ├── urls.py                 # App-level URL routing
+│   └── views.py                # API views / business logic
+│
+├── core/                       # Core/shared application
+│   ├── migrations/             # Database migrations
+│   ├── utils/                  # Shared utility functions
+│   ├── __init__.py
+│   ├── admin.py                # Admin configurations
+│   ├── apps.py                 # App configuration
+│   ├── models.py               # Common/shared models
+│   ├── permissions.py          # Custom permission classes
+│   ├── serializers.py          # Common serializers
+│   └── tests.py                # Core app tests
+│
+└── manage.py                   # Django management script
+
+
+
 ---
 
 ## 🔐 Authentication & Authorization
