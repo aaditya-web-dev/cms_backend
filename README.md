@@ -31,7 +31,7 @@ A scalable and secure **Content Management System (CMS) backend** built using **
 
 ## 📂 Project Structure (High Level)
 
-
+```bash
 cms_backend/
 ├── cms_backend/                # Django project configuration
 │   ├── __init__.py
@@ -62,7 +62,7 @@ cms_backend/
 │
 └── manage.py                   # Django management script
 
-
+```
 
 ---
 
@@ -79,7 +79,6 @@ cms_backend/
 
 - Create, read, update, and delete pages and sub-pages
 - Manage modular content sections dynamically
-- Assign roles and permissions to users
 - Secure endpoints with JWT authentication
 - Clean, reusable, and scalable API architecture
 
